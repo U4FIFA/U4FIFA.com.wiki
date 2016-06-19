@@ -1,4 +1,4 @@
-U4FIFA.com is a professional fifa coins seller whose main business is manage fifa 16 & [FIFA 17 Coins](http://www.u4fifa.com/) and points in a short period of time. We would expand the scope of our business activities in the next few months.
+U4FIFA.com is a professional fifa coins seller whose main business is manage [FIFA 17 Coins](http://www.u4fifa.com/) and points in a short period of time. We would expand the scope of our business activities in the next few months.
 
 Why Choose Us
 
